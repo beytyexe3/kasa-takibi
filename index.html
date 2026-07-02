@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kasa Takip</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="kasa-kutu">
+      <h2>💸 KASAM</h2>
+      <div class="bakiye-alani">
+        <span>Bakiye:</span>
+        <span id="bakiye" style="font-size: 32px; font-weight: bold">0</span>
+      </div>
+    </div>
+
+    <div class="form-alani">
+      <input
+        type="text"
+        id="aciklama"
+        placeholder="Ne yaptın?"
+        style="padding: 8px; width: 60%"
+      />
+      <input
+        type="number"
+        id="miktar"
+        placeholder="Tutar"
+        style="padding: 8px; width: 30%"
+      />
+      <br /><br />
+      <button
+        id="gelirBtn"
+        style="
+          background: #2ecc71;
+          color: white;
+          padding: 8px 20px;
+          border: none;
+        "
+      >
+        Gelir
+      </button>
+      <button
+        id="giderBtn"
+        style="
+          background: #e74c3c;
+          color: white;
+          padding: 8px 20px;
+          border: none;
+        "
+      >
+        Gider
+      </button>
+      <button
+        id="ekleBtn"
+        style="
+          background: #3498db;
+          color: white;
+          padding: 8px 30px;
+          border: none;
+        "
+      >
+        Ekle
+      </button>
+    </div>
+
+    <div class="liste-alani">
+      <h4>📋 İşlemler</h4>
+      <ul id="islemListesi" style="list-style: none; padding: 0"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
